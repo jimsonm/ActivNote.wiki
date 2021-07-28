@@ -9,20 +9,20 @@
 * GET `/api/users/:id` - returns a user
 * DELETE `/api/users/:id` - delete a user
 
-### Exercise List
-
-* POST `/api/exerciseList` - create an exercise in the exercise list
-* GET `/api/exerciseList` - returns the exercise list
-* PUT `/api/exerciseList/:id` - edits an exercise in the exercise list
-* GET `/api/exerciseList/:id` - returns a specific exercise from the exercise list
-* DELETE `/api/exerciseList/:id` - delete an exercise from the exercise list
-
 ### Exercises
 
-* POST `/api/exercise` - create an exercise for your workout
-* GET `/api/exercise/:id` - returns an exercise in a workout
-* PUT `/api/exercise/:id` - edits an exercise in a workout
-* DELETE `/api/exercise/:id` - delete an exercise from a workout
+* POST `/api/exercise` - create an exercise
+* GET `/api/exercise` - returns all exercises
+* PUT `/api/exercise/:id` - edits an exercise
+* GET `/api/exercise/:id` - returns a specific exercise
+* DELETE `/api/exercise/:id` - delete an exercise
+
+### Exercise Details
+
+* POST `/api/activity` - create details for a exercise
+* GET `/api/activity/:id` - returns the details an exercise
+* PUT `/api/activity/:id` - edits the details of an exercise
+* DELETE `/api/activity/:id` - delete the details of an exercise
 
 ### Workouts
 
