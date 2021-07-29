@@ -12,7 +12,7 @@
 ### Exercises
 
 * POST `/api/exercise` - create an exercise
-* GET `/api/exercise` - returns all exercises
+* GET `/api/exercise/all/:userId` - returns all exercises
 * PUT `/api/exercise/:id` - edits an exercise
 * GET `/api/exercise/:id` - returns a specific exercise
 * DELETE `/api/exercise/:id` - delete an exercise
