@@ -6,7 +6,7 @@ ActivNote is a fitness themed note taking app inspired by EverNote. This applica
 
 ### Hosting on Heroku
 
-* You can check out ActivNote on heroku here! [heroku link]
+* You can check out ActivNote on heroku here! https://activnote.herokuapp.com/
 
 ### New Account Creation, Login, Logout, Demo Login
 
